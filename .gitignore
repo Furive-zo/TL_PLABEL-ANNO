@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+
+# Model weights & checkpoints (too large for git — use LFS or share separately)
+ckpts/
+*.pt
+*.pth
+*.onnx
+*.ts
+
+# Datasets (large image/label data)
+datasets/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ultralytics / YOLOE clone
+yoloe/
+
+# Misc
+*.log
+runs/
